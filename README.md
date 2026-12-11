@@ -81,9 +81,7 @@ npm run dev
 
 ## 👩‍💻 Developed By
 
-- B. Akshaya
 - Manasa
-- M. Rishika
 
 ## 📌 Project Type
 
